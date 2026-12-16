@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/joho/godotenv v1.5.1
-	k8s.io/api v0.36.2
+	k8s.io/api v0.38.0
 	k8s.io/apimachinery v0.36.2
 	k8s.io/client-go v0.36.2
 )
